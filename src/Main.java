@@ -65,11 +65,11 @@ public class Main {
 
 
         };
-
+        int totalRounds = 3;
         int score = 0;
 
 
-        for (int round = 1; round <= 3; round ++) {
+        for (int round = 1; round <= totalRounds; round ++) {
 
             System.out.println();
 
@@ -119,14 +119,13 @@ public class Main {
             System.out.println("Current Score: " + score);
 
 
-
         }
 
 
 
         System.out.println();
         System.out.println(" ======= Final Score =======");
-        System.out.println(score);
+        System.out.println(score +"/" + totalRounds);
 
 
 
