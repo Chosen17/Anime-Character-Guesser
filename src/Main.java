@@ -1,10 +1,17 @@
-
+import java.util.Random;
 import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args){
 
+        Random random = new Random();
+
+
+
+
         Scanner scanner = new Scanner(System.in);
+
+
 
 
 
@@ -44,6 +51,8 @@ public class Main {
 
         System.out.println("\nHere are the potential characters it could be");
 
+        int randomIndex = random.nextInt(characters.length);
+
 
         for(int i = 0; i < characters.length; i ++){
             System.out.println((i + 1) + ": " + characters[i]);
@@ -65,15 +74,15 @@ public class Main {
 
         System.out.println();
 
-        for(int i = 0; i < animeClues[0].length; i++){
-            System.out.println("Clue " + (i + 1) + ": " + animeClues[0][i]);
+        for(int i = 0; i < animeClues[randomIndex].length; i++){
+            System.out.println("Clue " + (i + 1) + ": " + animeClues[randomIndex][i]);
         }
 
 
         System.out.println("Please enter your answer.");
         String playerGuess = scanner.nextLine();
 
-        String correctAns = characters[0];
+        String correctAns = characters[randomIndex];
 
 
         if(playerGuess.equalsIgnoreCase(correctAns)){
