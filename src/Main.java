@@ -16,7 +16,7 @@ public class Main {
 
 
 
-        System.out.println("_________________ANIME GUESSER!!!!_________________");
+        System.out.println("================= ANIME GUESSER!!!! =================");
 
         System.out.println("What is your name?");
         String name = scanner.nextLine();
@@ -66,12 +66,16 @@ public class Main {
 
         };
 
+        int score = 0;
+
 
         for (int round = 1; round <= 3; round ++) {
 
             System.out.println();
 
-            System.out.println("_______Round" + (round) + "_______");
+            System.out.println("======= Round" + (round) + " =======");
+
+
 
 
             System.out.println("\nHere are the potential characters it could be");
@@ -96,16 +100,35 @@ public class Main {
 
             String correctAns = characters[randomIndex];
 
+            System.out.println("DEBUG - Random Index: " + randomIndex);
+            System.out.println("DEBUG - Player Guess: [" + playerGuess + "]");
+            System.out.println("DEBUG - Correct Answer: [" + correctAns + "]");
+            System.out.println("DEBUG - Player Guess Length: " + playerGuess.length());
+            System.out.println("DEBUG - Correct Answer Length: " + correctAns.length());
+
 
             if (playerGuess.equalsIgnoreCase(correctAns)) {
                 System.out.println("Correct!!!");
+                score ++;
+
 
             } else {
                 System.out.println("Incorrect");
             }
 
+            System.out.println("Current Score: " + score);
+
+
 
         }
+
+
+
+        System.out.println();
+        System.out.println(" ======= Final Score =======");
+        System.out.println(score);
+
+
 
 
 
