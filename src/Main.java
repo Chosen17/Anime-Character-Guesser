@@ -96,15 +96,15 @@ public class Main {
 
 
             System.out.println("Please enter your answer.");
-            String playerGuess = scanner.nextLine();
+            String playerGuess = scanner.nextLine().trim();
 
             String correctAns = characters[randomIndex];
 
-            System.out.println("DEBUG - Random Index: " + randomIndex);
+            /* System.out.println("DEBUG - Random Index: " + randomIndex);
             System.out.println("DEBUG - Player Guess: [" + playerGuess + "]");
             System.out.println("DEBUG - Correct Answer: [" + correctAns + "]");
             System.out.println("DEBUG - Player Guess Length: " + playerGuess.length());
-            System.out.println("DEBUG - Correct Answer Length: " + correctAns.length());
+            System.out.println("DEBUG - Correct Answer Length: " + correctAns.length()); */
 
 
             if (playerGuess.equalsIgnoreCase(correctAns)) {
