@@ -67,6 +67,8 @@ public class Main {
         };
         int totalRounds = 3;
         int score = 0;
+        double accuracy = 0;
+
 
 
         for (int round = 1; round <= totalRounds; round ++) {
@@ -115,13 +117,22 @@ public class Main {
             System.out.println("Current Score: " + score);
 
 
+
+
+
+
         }
+
+        accuracy = (double) score/totalRounds * 100;
 
 
 
         System.out.println();
         System.out.println(" ======= Final Score =======");
         System.out.println(score +"/" + totalRounds);
+        System.out.println();
+        System.out.println("===== Accuracy =====");
+        System.out.printf("%.2f%%%n",accuracy);
 
 
 
