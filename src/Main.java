@@ -31,11 +31,19 @@ public class Main {
         System.out.println("What is your favourite anime character?");
         String favChar = scanner.nextLine();
 
+        System.out.println();
+
+        System.out.println("How many round would you like to play?");
+        int roundsChosen = scanner.nextInt();
+
+        System.out.println();
+
 
         System.out.println("\n========PLAYER PROFILE========");
         System.out.println("Name: " + name);
         System.out.println("Favourite Anime: " + favAnime);
         System.out.println("Favourite Anime Character: " + favChar);
+        System.out.println("Rounds Chosen: " + roundsChosen);
 
 
 
@@ -65,7 +73,8 @@ public class Main {
 
 
         };
-        int totalRounds = 10;
+
+        int totalRounds = roundsChosen;
         int score = 0;
         double accuracy = 0;
 
