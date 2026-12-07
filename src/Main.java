@@ -69,6 +69,8 @@ public class Main {
         int score = 0;
         double accuracy = 0;
 
+        boolean [] selected = new boolean[characters.length];
+
 
 
         for (int round = 1; round <= totalRounds; round ++) {
@@ -83,6 +85,8 @@ public class Main {
             System.out.println("\nHere are the potential characters it could be");
 
             int randomIndex = random.nextInt(characters.length);
+            selected[randomIndex] = true;
+            System.out.println(java.util.Arrays.toString(selected));
 
 
             for (int i = 0; i < characters.length; i++) {
