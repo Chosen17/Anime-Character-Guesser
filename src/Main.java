@@ -65,7 +65,7 @@ public class Main {
 
 
         };
-        int totalRounds = 3;
+        int totalRounds = 7;
         int score = 0;
         double accuracy = 0;
 
@@ -80,52 +80,53 @@ public class Main {
             System.out.println("======= Round" + (round) + " =======");
 
 
-
-
             System.out.println("\nHere are the potential characters it could be");
 
             int randomIndex = random.nextInt(characters.length);
-            selected[randomIndex] = true;
-            System.out.println(java.util.Arrays.toString(selected));
+
+            while (selected[randomIndex]) {
+
+                randomIndex = random.nextInt(characters.length);
+
+                System.out.println("DEBUG - Duplicate detected: " + characters[randomIndex]);
+
+            }
+                selected[randomIndex] = true;
+                System.out.println(java.util.Arrays.toString(selected));
 
 
-            for (int i = 0; i < characters.length; i++) {
-                System.out.println((i + 1) + ": " + characters[i]);
+                for (int i = 0; i < characters.length; i++) {
+                    System.out.println((i + 1) + ": " + characters[i]);
+                }
+
+
+                System.out.println();
+
+                for (int i = 0; i < animeClues[randomIndex].length; i++) {
+                    System.out.println("Clue " + (i + 1) + ": " + animeClues[randomIndex][i]);
+                }
+
+
+                System.out.println("Please enter your answer.");
+                String playerGuess = scanner.nextLine().trim();
+
+                String correctAns = characters[randomIndex];
+
+
+                if (playerGuess.equalsIgnoreCase(correctAns)) {
+                    System.out.println("Correct!!!");
+                    score++;
+
+
+                } else {
+                    System.out.println("Incorrect");
+                }
+
+                System.out.println("Current Score: " + score);
+
+
             }
 
-
-            System.out.println();
-
-            for (int i = 0; i < animeClues[randomIndex].length; i++) {
-                System.out.println("Clue " + (i + 1) + ": " + animeClues[randomIndex][i]);
-            }
-
-
-            System.out.println("Please enter your answer.");
-            String playerGuess = scanner.nextLine().trim();
-
-            String correctAns = characters[randomIndex];
-
-
-
-
-            if (playerGuess.equalsIgnoreCase(correctAns)) {
-                System.out.println("Correct!!!");
-                score ++;
-
-
-            } else {
-                System.out.println("Incorrect");
-            }
-
-            System.out.println("Current Score: " + score);
-
-
-
-
-
-
-        }
 
         accuracy = (double) score/totalRounds * 100;
 
