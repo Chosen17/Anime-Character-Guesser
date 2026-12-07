@@ -81,7 +81,7 @@ public class Main {
         boolean [] selected = new boolean[characters.length];
 
 
-        while (totalRounds > characters.length){
+        while (totalRounds > characters.length || totalRounds <= 0){
 
             System.out.println("THE SELECTED ROUNDS EXCEEDS THE ROUNDS AVAILABLE PLEASE SELECTED BETWEEN 1 - " + characters.length);
 
