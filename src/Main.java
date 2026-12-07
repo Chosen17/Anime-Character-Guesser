@@ -65,11 +65,21 @@ public class Main {
 
 
         };
-        int totalRounds = 7;
+        int totalRounds = 10;
         int score = 0;
         double accuracy = 0;
 
         boolean [] selected = new boolean[characters.length];
+
+
+        if(totalRounds > characters.length){
+
+            totalRounds = characters.length;
+
+            System.out.println("\nTHE NUMBER OF ROUNDS HAS BEEN REDUCED TO 7");
+
+
+        }
 
 
 
