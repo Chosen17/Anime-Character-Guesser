@@ -33,17 +33,17 @@ public class Main {
 
         System.out.println();
 
-        System.out.println("How many round would you like to play?");
-        int roundsChosen = scanner.nextInt();
-
-        System.out.println();
+            System.out.println("How many round would you like to play?");
+            int totalRounds = scanner.nextInt();
+            scanner.nextLine();
 
 
         System.out.println("\n========PLAYER PROFILE========");
         System.out.println("Name: " + name);
         System.out.println("Favourite Anime: " + favAnime);
         System.out.println("Favourite Anime Character: " + favChar);
-        System.out.println("Rounds Chosen: " + roundsChosen);
+        System.out.println();
+        System.out.println("Rounds Chosen: " + totalRounds);
 
 
 
@@ -74,21 +74,30 @@ public class Main {
 
         };
 
-        int totalRounds = roundsChosen;
+
         int score = 0;
         double accuracy = 0;
 
         boolean [] selected = new boolean[characters.length];
 
 
-        if(totalRounds > characters.length){
+        while (totalRounds > characters.length){
 
-            totalRounds = characters.length;
+            System.out.println("THE SELECTED ROUNDS EXCEEDS THE ROUNDS AVAILABLE PLEASE SELECTED BETWEEN 1 - " + characters.length);
 
-            System.out.println("\nTHE NUMBER OF ROUNDS HAS BEEN REDUCED TO 7");
+            System.out.println("How many round would you like to play?");
+            totalRounds = scanner.nextInt();
+            scanner.nextLine();
+
+
+
+
+
 
 
         }
+
+        System.out.println("\nYou have selected " + totalRounds + " rounds");
 
 
 
