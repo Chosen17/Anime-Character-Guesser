@@ -33,7 +33,19 @@ public class Main {
 
         System.out.println();
 
-            System.out.println("How many round would you like to play?");
+            System.out.println("How many rounds would you like to play?");
+
+
+            while(!scanner.hasNextInt()){
+                System.out.println("This is not a valid input");
+                scanner.nextLine();
+
+                System.out.println("How many rounds would you like to play");
+
+
+
+            }
+
             int totalRounds = scanner.nextInt();
             scanner.nextLine();
 
@@ -82,20 +94,32 @@ public class Main {
 
 
         while (totalRounds > characters.length || totalRounds <= 0){
-
-            System.out.println("THE SELECTED ROUNDS EXCEEDS THE ROUNDS AVAILABLE PLEASE SELECTED BETWEEN 1 - " + characters.length);
-
+            System.out.println("THE SELECTED ROUNDS IS NOT VALID PLEASE SELECTED BETWEEN 1 - " + characters.length);
             System.out.println("How many round would you like to play?");
+
+            while(!scanner.hasNextInt()) {
+
+                System.out.println("This is not a valid input");
+                scanner.nextLine();
+
+                System.out.println("How many round would you like to play?");
+
+            }
+
+
+
             totalRounds = scanner.nextInt();
             scanner.nextLine();
 
+            }
 
 
 
 
 
 
-        }
+
+
 
         System.out.println("\nYou have selected " + totalRounds + " rounds");
 
