@@ -7,9 +7,16 @@ public class Main {
     public static void displayWelcome(){
 
         System.out.println("================= ANIME GUESSER!!!! =================");
+        System.out.println("What is your name?");
 
 
 
+    }
+
+    public static void greetPlayer(String name){
+
+
+        System.out.println("Welcome " + name + " to this anime guesser program");
     }
     public static void main(String[] args){
 
@@ -26,11 +33,13 @@ public class Main {
 
 
         displayWelcome();
-
-        System.out.println("What is your name?");
         String name = scanner.nextLine();
+        greetPlayer(name);
 
-        System.out.println("Welcome " + name + " to this anime guesser program");
+
+
+
+
         System.out.println("where you give me your favourite anime and I ask you questions about certain characters which you have to guess who i am speaking about.");
 
 
