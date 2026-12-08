@@ -2,6 +2,15 @@ import java.util.Random;
 import java.util.Scanner;
 
 public class Main {
+
+
+    public static void displayWelcome(){
+
+        System.out.println("================= ANIME GUESSER!!!! =================");
+
+
+
+    }
     public static void main(String[] args){
 
         Random random = new Random();
@@ -16,7 +25,7 @@ public class Main {
 
 
 
-        System.out.println("================= ANIME GUESSER!!!! =================");
+        displayWelcome();
 
         System.out.println("What is your name?");
         String name = scanner.nextLine();
