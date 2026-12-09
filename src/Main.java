@@ -18,6 +18,17 @@ public class Main {
 
         System.out.println("Welcome " + name + " to this anime guesser program");
     }
+
+    public static double calculateAccuracy(int playerScore, int totalRounds){
+        double accuracy = (double) playerScore/totalRounds * 100;
+        return accuracy;
+
+
+
+
+
+
+    }
     public static void main(String[] args){
 
         Random random = new Random();
@@ -198,16 +209,15 @@ public class Main {
             }
 
 
-        accuracy = (double) score/totalRounds * 100;
 
 
-
+        double result = calculateAccuracy(score, totalRounds);
         System.out.println();
         System.out.println(" ======= Final Score =======");
         System.out.println(score +"/" + totalRounds);
         System.out.println();
         System.out.println("===== Accuracy =====");
-        System.out.printf("%.2f%%%n",accuracy);
+        System.out.printf("%.2f%%%n",result);
 
 
 
